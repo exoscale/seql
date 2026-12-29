@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/clojure.yml':
         - 'actions/checkout@v7.0.1'
-        - 'delaguardo/setup-clojure@13.7.0'
+        - 'delaguardo/setup-clojure@13.8.0'
         - 'mikepenz/action-junit-report@v6.7.1'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -13,9 +13,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'delaguardo/setup-clojure@13.7.0':
-        ref: '13.7.0'
-        commit: 'sha1-6d46099eae24853c33c0482f2bb54edf4f1a4c74'
+    'delaguardo/setup-clojure@13.8.0':
+        ref: '13.8.0'
+        commit: 'sha1-904f30e4c15ed93873427f018aac3de830a2f04a'
         owner_id: 542042
         repo_id: 203204970
     'mikepenz/action-junit-report@v6.7.1':
